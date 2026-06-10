@@ -1,0 +1,13 @@
+# =============================================================================
+# requirements.txt — bibliotecas necessárias para rodar o projeto
+# =============================================================================
+#
+# Para instalar tudo de uma vez, execute no terminal:
+#   pip install -r requirements.txt
+#
+# =============================================================================
+
+groq==1.4.0
+python-dotenv==1.2.2
+numpy==2.4.6
+sentence-transformers==5.5.1
